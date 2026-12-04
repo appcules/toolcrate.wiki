@@ -1,0 +1,1 @@
+Welcome to the ToolCrate wiki. Pages are being migrated here — see the Installation Guide and FAQ in the sidebar once they appear.
