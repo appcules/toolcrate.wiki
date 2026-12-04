@@ -17,8 +17,8 @@ Requires WebView2, which ships with Windows 11 and current Windows 10.
 
 ## Linux
 
-- Debian/Ubuntu: `sudo apt install ./ToolCrate_0.1.0_amd64.deb`
-- Fedora/RHEL: `sudo dnf install ./ToolCrate-0.1.0-1.x86_64.rpm`
+- Debian/Ubuntu: `sudo apt install ./ToolCrate_0.1.1_amd64.deb`
+- Fedora/RHEL: `sudo dnf install ./ToolCrate-0.1.1-1.x86_64.rpm`
 - In WSL2 with WSLg, the .deb installs the same way and ToolCrate appears in the Windows Start menu.
 
 ## Uninstalling
