@@ -1,13 +1,13 @@
 # FAQ
 
 **Are my files really never uploaded?**
-Right. Every tool runs in the app on your device. There is no ToolCrate server. The code is open source (MIT) precisely so this is verifiable: https://github.com/appcules/toolcrate
+Right. Every tool runs in the app on your device. There is no ToolCrate server. The source is public under the Business Source License 1.1 precisely so this is verifiable: https://github.com/appcules/toolcrate
 
 **Does it work offline?**
 Yes — fully. After installation, no network is used at all.
 
 **Is it really free?**
-Yes. ToolCrate is a free product from Appcules, and the source is MIT licensed.
+Yes. ToolCrate is a free product from Appcules, and the source is public under the Business Source License 1.1 (versions v0.4.0 and earlier remain MIT).
 
 **Which platforms are supported?**
 Windows, macOS, and Linux (Debian/Ubuntu .deb, Fedora/RHEL .rpm). The same tools also run as a static web app served locally.
